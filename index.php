@@ -1,0 +1,1 @@
+<?php require __DIR__.'/config/config.php'; require __DIR__.'/includes/functions.php'; if (!empty($_SESSION['admin_id']) && in_array($_SESSION['role'] ?? '', ['admin', 'main_admin'], true)) redirect('/admin/index.php'); if (!empty($_SESSION['user_id']) && ($_SESSION['role'] ?? '') === 'user') redirect('/user/dashboard.php'); redirect('/authorization/login.php');
