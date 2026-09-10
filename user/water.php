@@ -1,0 +1,1 @@
+<?php $_GET['category']='Water'; require __DIR__.'/bill-pay.php';
