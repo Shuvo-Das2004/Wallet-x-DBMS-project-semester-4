@@ -14,7 +14,7 @@ WalletX is a mobile-based digital wallet simulation. It uses PHP and MySQL to pr
 - Add money to the wallet
 - Admin and Main Admin panels
 - Enable or disable services and features
-
+https://github.com/Shohan-Barua/Wallet-x-DBMS-project-semester-4/blob/master/README.md
 ## Academic Context
 
 WalletX was developed as an academic project for a **Database Management System (DBMS) course**. The project demonstrates database design, SQL integration, CRUD operations, authentication, transactions, and role-based application management.
@@ -23,7 +23,7 @@ WalletX was developed as an academic project for a **Database Management System 
 
 | Member | GitHub | Responsibilities |
 |---|---|---|
-| Shohan-Barua | [Shohan-Barua](https://github.com/Shohan-Barua) | Backend and database development |
+| Shohan-Barua | [Shohan-Barua](https://github.com/Shohan-Barua) | Backend, database development and linux server configaration |
 | Yeasin Hossain | [Yeasinhossain0](https://github.com/Yeasinhossain0) | UI design and Frontend |
 | Shuvo Das | [Shuvo-Das2004](https://github.com/Shuvo-Das2004) | Frontend and database development |
 
