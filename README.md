@@ -24,7 +24,7 @@ WalletX was developed as an academic project for a **Database Management System 
 | Member | GitHub | Responsibilities |
 |---|---|---|
 | Shohan-Barua | [Shohan-Barua](https://github.com/Shohan-Barua) | Backend, database development and linux server configaration |
-| Yeasin Hossain | [Yeasinhossain0](https://github.com/Yeasinhossain0) | UI design and Frontend |
+| Yeasin Hossain | [Yeasinhossain0](https://github.com/Yeasinhossain0) | UI design, Frontend and reports  |
 | Shuvo Das | [Shuvo-Das2004](https://github.com/Shuvo-Das2004) | Frontend and database development |
 
 ## Technology
