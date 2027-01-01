@@ -13,7 +13,7 @@ WalletX is a mobile-based digital wallet simulation. It uses PHP and MySQL to pr
 - Toll and transport payments
 - Add money to the wallet
 - Admin and Main Admin panels
-- Enable or disable services and features
+- Enable or disable services & features
 https://github.com/Shohan-Barua/Wallet-x-DBMS-project-semester-4/blob/master/README.md
 ## Academic Context
 
